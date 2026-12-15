@@ -1,5 +1,11 @@
 # JieBang · 接棒
 
+## [🚀 Try JieBang online](https://shikithono.github.io/jiebang/#en) · [中文体验](https://shikithono.github.io/jiebang/#zh)
+
+No sign-up or installation. Choose what to bring, click **Copy packing instructions**, then paste into your original AI chat.
+
+[Offline app, skill and demo](https://github.com/shikithono/jiebang/releases)
+
 English · [简体中文](README.zh-CN.md) · [Skill](skills/jiebang/SKILL.md) · [Example handoff](examples/handoff-demo.zip)
 
 **Switch AI. Keep going.**
