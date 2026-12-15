@@ -1,5 +1,11 @@
 # 接棒 JieBang
 
+## [🚀 在线体验 · 直接打开接棒](https://shikithono.github.io/jiebang/#zh) · [English](https://shikithono.github.io/jiebang/#en)
+
+无需注册或安装。选好要带走的内容，点「复制打包指令」，粘贴到原来的 AI 对话中。
+
+[下载离线版、Skill 和示例包](https://github.com/shikithono/jiebang/releases)
+
 [English](README.md) · 简体中文 · [接棒 Skill](skills/jiebang/SKILL.md) · [虚构月报示例](examples/handoff-demo.zip)
 
 **换个 AI，接着做。**
